@@ -3,8 +3,8 @@ import ExploreBtn from "@/components/ExploreBtn"
 
 
 const events = [
-  {image : '/images/event1.png', title: 'Event 1'},
-  {image : '/images/event2.png', title: 'Event 2'},
+  {image : '/images/event1.png', title: 'Event 1', slug: 'event-1', location: 'New York', date: '2024-07-15', time: '10:00 AM'},
+  {image : '/images/event2.png', title: 'Event 2', slug: 'event-2', location: 'San Francisco', date: '2024-08-20', time: '2:00 PM'},
 ]
 function Page() {
   return (
